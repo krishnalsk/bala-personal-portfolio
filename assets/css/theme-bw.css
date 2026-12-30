@@ -1,0 +1,357 @@
+/*-----------------------------------*\
+  #theme-bw.css
+  Professional Black & White Editorial Theme
+  Typography: Times New Roman
+\*-----------------------------------*/
+
+:root {
+  --bg-gradient-onyx: #f3f4f6;
+  --bg-gradient-jet: #ffffff;
+  --bg-gradient-yellow-1: #111111;
+  --bg-gradient-yellow-2: #262626;
+  --border-gradient-onyx: #e5e5e5;
+  --text-gradient-yellow: #111111;
+
+  --jet: #e5e5e5;
+  --onyx: #f3f4f6;
+  --eerie-black-1: #ffffff;
+  --eerie-black-2: #ffffff;
+  --smoky-black: #f5f5f4;
+  --white-1: #111111;
+  --white-2: #111111;
+  --orange-yellow-crayola: #111111;
+  --vegas-gold: #333333;
+  --light-gray: #374151;
+  --light-gray-70: #4b5563;
+  --bittersweet-shimmer: #b91c1c;
+
+  --ff-poppins: 'Times New Roman', Times, Georgia, serif;
+
+  --shadow-1: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --shadow-2: 0 6px 20px rgba(0, 0, 0, 0.07);
+  --shadow-3: 0 10px 28px rgba(0, 0, 0, 0.08);
+  --shadow-4: 0 16px 36px rgba(0, 0, 0, 0.08);
+  --shadow-5: 0 20px 44px rgba(0, 0, 0, 0.1);
+}
+
+html {
+  font-family: 'Times New Roman', Times, Georgia, serif;
+}
+
+body {
+  background: var(--smoky-black);
+  color: var(--white-1);
+}
+
+/* Cards & Surfaces */
+.sidebar,
+article {
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  box-shadow: var(--shadow-2);
+}
+
+.content-card {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  box-shadow: var(--shadow-1);
+}
+
+.content-card::before {
+  background: #fafafa;
+}
+
+.separator {
+  background: #e5e5e5;
+}
+
+/* Sidebar Typography & Responsive Wrapping */
+.avatar-box {
+  background: #111111;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e5e5e5;
+}
+
+.info-content .name {
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1.25;
+}
+
+.info-content .title {
+  color: #111111;
+  background: #f3f4f6;
+  border: 1px solid #e5e5e5;
+  font-weight: 600;
+}
+
+.info_more-btn {
+  color: #111111;
+  background: #ffffff;
+  border: 1px solid #d4d4d4;
+}
+
+.info_more-btn::before {
+  background: #ffffff;
+}
+
+.info_more-btn:hover,
+.info_more-btn:focus {
+  background: #111111;
+  color: #ffffff;
+}
+
+.info_more-btn:hover::before,
+.info_more-btn:focus::before {
+  background: #111111;
+}
+
+.icon-box {
+  background: #f3f4f6;
+  border: 1px solid #e5e5e5;
+  color: #111111;
+}
+
+.icon-box::before {
+  background: #f3f4f6;
+}
+
+.contact-title {
+  color: #6b7280;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.contact-info :is(.contact-link, time, address) {
+  color: #111111;
+  word-break: break-word;
+}
+
+.social-item .social-link {
+  color: #374151;
+}
+
+.social-item .social-link:hover {
+  color: #111111;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e5e5e5;
+  box-shadow: var(--shadow-2);
+}
+
+.navbar-link {
+  color: #525252;
+  font-weight: 500;
+}
+
+.navbar-link:hover,
+.navbar-link:focus {
+  color: #111111;
+}
+
+.navbar-link.active {
+  color: #111111;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* Headings & Article Titles */
+.h2, .h3, .h4, .h5 {
+  color: #111111;
+}
+
+.article-title::after {
+  background: #111111;
+}
+
+.about-text {
+  color: #374151;
+  line-height: 1.7;
+}
+
+/* Service Cards with Simple Monochrome Icons */
+.service-item {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  box-shadow: var(--shadow-1);
+}
+
+.service-item::before {
+  background: #fafafa;
+}
+
+.service-icon-box {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 12px;
+  background: #111111;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.service-item-text {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* Timeline & Skills */
+.timeline-item::before {
+  background: #d4d4d4;
+}
+
+.timeline-item::after {
+  background: #111111;
+  box-shadow: 0 0 0 4px #e5e5e5;
+}
+
+.timeline-list span {
+  color: #4b5563;
+  font-weight: 600;
+}
+
+.timeline-text {
+  color: #374151;
+}
+
+.skill-progress-bg {
+  background: #e5e5e5;
+}
+
+.skill-progress-fill {
+  background: #111111;
+}
+
+.skills-item data {
+  color: #374151;
+}
+
+/* Portfolio Filters & Project Cards */
+.filter-item button {
+  color: #525252;
+  font-weight: 500;
+}
+
+.filter-item button:hover {
+  color: #111111;
+}
+
+.filter-item button.active {
+  color: #111111;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.filter-select {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #d4d4d4;
+}
+
+.select-list {
+  background: #ffffff;
+  border: 1px solid #d4d4d4;
+}
+
+.select-item button {
+  background: #ffffff;
+  color: #111111;
+}
+
+.select-item button:hover {
+  background: #f3f4f6;
+}
+
+.project-item-icon-box {
+  background: #111111;
+  color: #ffffff;
+}
+
+.project-title {
+  color: #111111;
+  font-weight: 700;
+}
+
+.project-category {
+  color: #4b5563;
+}
+
+/* Contact Map & Form */
+.mapbox {
+  background: #f3f4f6;
+  border: 1px solid #e5e5e5;
+  margin-bottom: 30px;
+}
+
+.mapbox iframe {
+  filter: grayscale(1) contrast(1.05);
+}
+
+.form-input {
+  background: #ffffff;
+  color: #111111;
+  border: 1px solid #d4d4d4;
+}
+
+.form-input::placeholder {
+  color: #6b7280;
+}
+
+.form-input:focus {
+  border-color: #111111;
+}
+
+.form-btn {
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+}
+
+.form-btn::before {
+  background: #111111;
+}
+
+.form-btn:hover {
+  background: #262626;
+}
+
+.form-btn:hover::before {
+  background: #262626;
+}
+
+.form-btn:disabled {
+  background: #e5e5e5;
+  color: #737373;
+  border-color: #d4d4d4;
+}
+
+.form-btn:disabled::before {
+  background: #e5e5e5;
+}
+
+/* Desktop & Phone Responsiveness Fixes */
+@media (min-width: 1250px) {
+  .info-content .name {
+    white-space: normal;
+    text-align: center;
+    font-size: 21px;
+  }
+
+  .contact-info :is(.contact-link) {
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    word-break: break-word;
+  }
+}
