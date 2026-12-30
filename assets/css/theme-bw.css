@@ -355,3 +355,174 @@ article {
     word-break: break-word;
   }
 }
+
+/*-----------------------------------*\
+  #ANIMATIONS & MICRO-INTERACTIONS
+\*-----------------------------------*/
+
+@keyframes bwFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bwSkillFill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/* Page / Tab Entrance */
+article.active {
+  animation: bwFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Staggered Card & Item Reveals */
+article.active .service-item,
+article.active .timeline-item,
+article.active .skills-item,
+article.active .project-item.active {
+  animation: bwFadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+article.active .service-item:nth-child(1),
+article.active .timeline-item:nth-child(1),
+article.active .skills-item:nth-child(1),
+article.active .project-item.active:nth-child(1) { animation-delay: 0.06s; }
+
+article.active .service-item:nth-child(2),
+article.active .timeline-item:nth-child(2),
+article.active .skills-item:nth-child(2),
+article.active .project-item.active:nth-child(2) { animation-delay: 0.14s; }
+
+article.active .service-item:nth-child(3),
+article.active .timeline-item:nth-child(3),
+article.active .skills-item:nth-child(3) { animation-delay: 0.22s; }
+
+article.active .service-item:nth-child(4),
+article.active .timeline-item:nth-child(4),
+article.active .skills-item:nth-child(4) { animation-delay: 0.30s; }
+
+article.active .skills-item:nth-child(5) { animation-delay: 0.38s; }
+
+/* Animated Skill Progress Bars */
+article.active .skill-progress-fill {
+  transform-origin: left center;
+  animation: bwSkillFill 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+/* Avatar Hover */
+.avatar-box {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.avatar-box:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Service Card Hover */
+.service-item {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
+
+.service-item:hover {
+  transform: translateY(-4px);
+  border-color: #111111;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.09);
+}
+
+.service-icon-box {
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.service-item:hover .service-icon-box {
+  transform: scale(1.08);
+}
+
+/* Portfolio Card Hover */
+.project-item > a {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-item:hover > a {
+  transform: translateY(-4px);
+}
+
+.project-img img {
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-item:hover .project-img img {
+  transform: scale(1.06);
+}
+
+/* Social & Nav Link Micro-interactions */
+.social-item .social-link {
+  display: inline-flex;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.social-item .social-link:hover {
+  transform: translateY(-2px);
+}
+
+.navbar-link {
+  transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar-link:hover {
+  transform: translateY(-1px);
+}
+
+/* Contact Button Hover */
+.form-btn {
+  transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-btn:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.form-btn ion-icon {
+  transition: transform 0.25s ease;
+}
+
+.form-btn:not(:disabled):hover ion-icon {
+  transform: translateX(3px);
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  article.active,
+  article.active .service-item,
+  article.active .timeline-item,
+  article.active .skills-item,
+  article.active .project-item.active,
+  article.active .skill-progress-fill {
+    animation: none !important;
+  }
+
+  .avatar-box,
+  .service-item,
+  .service-icon-box,
+  .project-item > a,
+  .project-img img,
+  .social-item .social-link,
+  .navbar-link,
+  .form-btn,
+  .form-btn ion-icon {
+    transition: none !important;
+  }
+}
